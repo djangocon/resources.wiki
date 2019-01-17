@@ -18,3 +18,4 @@
 * Travel adaptor kits
 * Charity donations 
 * A hosted speaker dinner 
+* Combo charging cable set
