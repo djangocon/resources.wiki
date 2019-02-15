@@ -19,3 +19,4 @@
 * Charity donations 
 * A hosted speaker dinner 
 * Combo charging cable set
+* [Pennants](https://oxfordpennant.com/pages/custompennants)
